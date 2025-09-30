@@ -5,9 +5,8 @@ It’s a clean and modern space where I showcase my projects, services, and what
 
 ## ✨ What’s Inside
 - Responsive design (mobile-friendly, dark/light mode)  
-- Projects with live demos and GitHub links  
-- Services I offer for startups (MVP landing pages, dashboards, rapid prototyping)  
-- Contact form to connect directly 
+- Features 3-5 detailed projects with live demos and clean GitHub repository links that demonstrate complex technical skills  
+- Includes a functional Contact Form for easy communication, alongside direct links to my Resume and LinkedIn.
 
 ![website scrennshot](./src/assets/personal-website.png)
 

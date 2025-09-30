@@ -27,13 +27,12 @@ const About = () => {
         viewport={{ once: true }}
         className="mt-6 max-w-2xl text-lg text-gray-600 dark:text-gray-300 text-center"
       >
-        I’m a frontend developer specializing in{" "}
+        I’m a frontend developer passionate about{" "}
         <span className="font-semibold text-highlight">
-          high-converting MVP landing pages
-        </span>{" "}
-        for startups. My mission is simple: help founders validate their ideas
-        fast, impress investors, and attract early users with modern, clean, and
-        scalable UI.
+          building responsive and user-friendly web applications
+        </span>
+        . My goal is to create clean, scalable, and accessible UIs that bring
+        ideas to life and deliver great user experiences.
       </motion.p>
 
       {/* Skills / Highlights */}
@@ -51,8 +50,8 @@ const About = () => {
             Modern Tech
           </h3>
           <p className="mt-2 text-gray-600 dark:text-gray-300">
-            I use React, Next.js, Tailwind, and Framer Motion to deliver fast,
-            responsive, and visually engaging landing pages.
+            Skilled in React, Next.js, Tailwind CSS, APIs and State Management
+            to create fast, responsive, and visually engaging applications.
           </p>
         </motion.div>
 
@@ -66,11 +65,11 @@ const About = () => {
         >
           <Rocket className="w-10 h-10 text-highlight mb-4" />
           <h3 className="text-xl font-semibold text-gray-900 dark:text-lightmode">
-            Startup Speed
+            Fast Learning & Adaptability
           </h3>
           <p className="mt-2 text-gray-600 dark:text-gray-300">
-            I move fast without breaking things—helping founders launch MVPs and
-            iterate quickly based on real user feedback.
+            I quickly adapt to new tools and frameworks, staying up to date with
+            modern frontend practices to deliver reliable solutions.
           </p>
         </motion.div>
 
@@ -84,11 +83,12 @@ const About = () => {
         >
           <Target className="w-10 h-10 text-highlight mb-4" />
           <h3 className="text-xl font-semibold text-gray-900 dark:text-lightmode">
-            Conversion First
+            Problem-Solving
           </h3>
           <p className="mt-2 text-gray-600 dark:text-gray-300">
-            Every design choice is made with one goal: to capture attention and
-            drive signups, leads, or funding opportunities.
+            I love problem solving. And I focus on writing clean, maintainable
+            code and building intuitive user interfaces that solve real-world
+            problems.
           </p>
         </motion.div>
       </div>

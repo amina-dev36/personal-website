@@ -41,10 +41,10 @@ const Navbar = () => {
             <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gray-800 dark:bg-lightmode transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-in-out"></span>
           </a>
           <a
-            href="#services"
+            href="#skills"
             className="relative group transition-colors duration-300"
           >
-            SERVICES{" "}
+            SKILLS{" "}
             <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gray-800 dark:bg-lightmode transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-in-out"></span>
           </a>
           <a
@@ -84,9 +84,9 @@ const Navbar = () => {
               <Wrench className="w-6 h-6" />
               <span>Projects</span>
             </a>
-            <a href="#services" className="flex flex-col justify-center hover:underline">
+            <a href="#skills" className="flex flex-col justify-center hover:underline">
               <HandPlatter className="w-6 h-6" />
-              <span>Services</span>
+              <span>Skills</span>
             </a>
             <a href="#contact" className="flex flex-col justify-center hover:underline">
               <PhoneOutgoing className="w-6 h-6" />

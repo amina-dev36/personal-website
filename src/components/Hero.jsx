@@ -50,11 +50,8 @@ const Hero = () => {
           transition={{ duration: 0.6 }}
           className="text-3xl md:text-5xl font-extrabold text-gray-900 dark:text-lightmode text-start"
         >
-          I craft{" "}
-          <span className="text-highlight">
-            high-converting MVP landing pages
-          </span>
-          <br /> for startups
+          Frontend Developer <br />
+          <span className="text-highlight">crafting responsive web apps</span>
         </motion.h1>
 
         <motion.p
@@ -63,9 +60,10 @@ const Hero = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="mt-6 max-w-2xl text-lg md:text-xl text-gray-600 dark:text-gray-300 text-start"
         >
-          I help founders validate ideas fast with modern landing pages built
-          using React, Next.js, Tailwind, and Framer Motion — designed to
-          impress investors and convert early users.
+          Passionate about building fast, accessible, and user-friendly websites
+          using React, Next.js, Tailwind CSS, and modern JavaScript. I’m eager
+          to bring value as a frontend developer and collaborate on impactful
+          projects.
         </motion.p>
 
         {/* Buttons */}
@@ -87,10 +85,11 @@ const Hero = () => {
           </a>
 
           <a
-            href="#contact"
+            href="/resume.pdf"
+            download="Amina_Farah_Resume.pdf"
             className="px-6 py-3 rounded-full border border-gray-800 dark:border-lightmode text-gray-700 dark:text-gray-200 font-semibold transition"
           >
-            Hire Me
+            Download Resume
           </a>
         </motion.div>
       </div>

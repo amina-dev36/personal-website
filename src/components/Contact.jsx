@@ -18,15 +18,6 @@ export default function Contact() {
           >
             Let’s work together
           </motion.h2>
-          <motion.p
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ delay: 0.2 }}
-            className="mt-3 text-gray-600 dark:text-gray-400"
-          >
-            Whether you’re building a new product or need help polishing your
-            MVP, I’d love to hear from you.
-          </motion.p>
 
           {/* Contact Form */}
           <motion.form
